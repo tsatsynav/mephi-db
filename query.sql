@@ -1,3 +1,5 @@
+SET timezone = 'UTC';
+
 SELECT 
   r.route_no,
   r.departure_airport,
